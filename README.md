@@ -213,6 +213,17 @@ Full dataset: https://github.com/hongping-zh/ecocompute-dynamic-eval
 - 🧠 [OpenClaw Skill](https://clawhub.ai/hongping-zh/ecocompute)
 - 📊 [Interactive Dashboard](https://hongping-zh.github.io/ecocompute-dynamic-eval/)
 
+---
+
+## Part of the EcoCompute ecosystem
+
+- **[ecocompute-mlcube](https://github.com/hongping-zh/ecocompute-mlcube)** — Measure energy on YOUR GPU
+- **[quant-energy](https://github.com/hongping-zh/quant-energy)** — Interactive curves + API (deploys [quantenergy.tech](https://quantenergy.tech))
+- **[ecocompute-ai](https://github.com/hongping-zh/ecocompute-ai)** — RTX 5090 benchmark suite
+- **[ecocompute-action](https://github.com/hongping-zh/hongping-zh-ecocompute-action)** — CI audit for LLM energy waste *(this repo)*
+
+→ **[quantenergy.tech](https://quantenergy.tech)** for the full dataset
+
 ## License
 
 MIT
